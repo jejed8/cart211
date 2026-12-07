@@ -10,4 +10,6 @@
 ## Assessment 03 & 04
 
 - [Ocean Vuong - Workshop Brief](https://jejed8.github.io/cart211/assessments/assessment_03/index.html)
-  
+
+## Assessment 05 & 06
+[Complex Grid - Workship Brief](https://jejed8.github.io/cart211/assessments/duverseau_jeremy-ass5-6/index.html)
